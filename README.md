@@ -174,4 +174,4 @@ ZImageCLI quantize -i models/z-image-turbo -o models/z-image-turbo-q8 --bits 8 -
 
 ## License
 
-MIT License
+[MITNC-1.0](LICENSE) applies only to original code and documentation by Anchen Li. Code adapted from mlx-swift-lm retains its upstream terms. Model weights and other third-party assets are excluded. Third-party materials remain subject to their own terms.
